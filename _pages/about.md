@@ -15,20 +15,19 @@ I am currently a Ph.D. student at the Key Laboratory of Intelligent Perception a
 * **Remote Sensing & Hyperspectral Image Analysis**: Cross-View UAV-Satellite Spatial Intelligence, Meta-Learning & Reinforcement Learning for Hyperspectral Band Selection
 
 ## News
-* **[2026]** Two papers (**A3R** and **LinkS²Bench**) have been accepted to <span style="color: #1565c0; font-weight: bold;">AAAI 2027</span>!
-* **[2026]** One paper on few-shot heterogeneous hyperspectral band selection (**FHBS-UML**) has been accepted to <span style="color: #1565c0; font-weight: bold;">IEEE TGRS</span> (as Corresponding Author).
-* **[2026]** One paper on zero-shot heterogeneous hyperspectral band selection (**M³BS**) has been accepted to <span style="color: #1565c0; font-weight: bold;">IEEE TGRS</span> and selected as an <span style="color: #c62828; font-weight: bold;">ESI Highly Cited Paper</span>!
+* **[2026]** Two papers (**A3R** and **LinkS²Bench**) have been accepted to <span style="color: blue; font-weight: bold;">AAAI 2027</span>!
+* **[2026]** One paper on few-shot heterogeneous hyperspectral band selection (**FHBS-UML**) has been accepted to <span style="color: blue; font-weight: bold;">IEEE TGRS</span> (as Corresponding Author).
+* **[2026]** One paper on zero-shot heterogeneous hyperspectral band selection (**M³BS**) has been accepted to <span style="color: blue; font-weight: bold;">IEEE TGRS</span> and selected as an <span style="color: red; font-weight: bold;">ESI Highly Cited Paper</span>!
 
 ## Selected Publications
-(* indicates corresponding author)
 
 ### 3D Scene Understanding & Spatial Intelligence
 * **A3R: Agentic Affordance Reasoning via Cross-Dimensional Evidence in 3D Gaussian Scenes**  
   **Di Li**, Jie Feng, Guanbin Li, Ronghua Shang, Yuhui Zheng, Weisheng Dong, Guangming Shi  
-  *Proceedings of the AAAI Conference on Artificial Intelligence (<span style="color: #1565c0; font-weight: bold;">AAAI</span>)*, 2027. [[arXiv](https://arxiv.org/abs/2604.01882)]
+  *Proceedings of the AAAI Conference on Artificial Intelligence (<span style="color: blue; font-weight: bold;">AAAI</span>)*, 2027. [[arXiv](https://arxiv.org/abs/2604.01882)]
 * **Are VLMs Lost Between Sky and Space? LinkS²Bench for UAV-Satellite Dynamic Cross-View Spatial Intelligence**  
   Dian Liu, Jie Feng, **Di Li**, Yuhui Zheng, Guanbin Li, Weisheng Dong, Guangming Shi  
-  *Proceedings of the AAAI Conference on Artificial Intelligence (<span style="color: #1565c0; font-weight: bold;">AAAI</span>)*, 2027. [[arXiv](https://arxiv.org/abs/2604.02020)]
+  *Proceedings of the AAAI Conference on Artificial Intelligence (<span style="color: blue; font-weight: bold;">AAAI</span>)*, 2027. [[arXiv](https://arxiv.org/abs/2604.02020)]
 * **SeqAffordSplat: Scene-level Sequential Affordance Reasoning on 3D Gaussian Splatting**  
   **Di Li**, Jie Feng, Jiahao Chen, Weisheng Dong, Guanbin Li, Yuhui Zheng, Mingtao Feng, Guangming Shi  
   *arXiv preprint arXiv:2507.23772*, 2025. [[arXiv](https://arxiv.org/abs/2507.23772)]
@@ -38,16 +37,16 @@ I am currently a Ph.D. student at the Key Laboratory of Intelligent Perception a
 
 ### Hyperspectral Image Analysis & Remote Sensing
 * **Few-Shot Heterogeneous Hyperspectral Band Selection via Uncertainty-Aware Meta-Learning**  
-  Jie Feng, Tao Tao, **Di Li\***, Yuhui Zheng, Ronghua Shang, Weisheng Dong, Guangming Shi  
-  *IEEE Transactions on Geoscience and Remote Sensing (<span style="color: #1565c0; font-weight: bold;">IEEE TGRS</span>)*, 2026. [[Paper](https://ieeexplore.ieee.org/document/11589409/)]
+  Jie Feng, Tao Tao, **Di Li** (Corresponding Author), Yuhui Zheng, Ronghua Shang, Weisheng Dong, Guangming Shi  
+  *IEEE Transactions on Geoscience and Remote Sensing (<span style="color: blue; font-weight: bold;">IEEE TGRS</span>)*, 2026. [[Paper](https://ieeexplore.ieee.org/document/11589409/)]
 * **Multi-Teacher Multi-Objective Meta-Learning for Zero-Shot Heterogeneous Hyperspectral Band Selection**  
   **Di Li**, Jie Feng, Baofa He, Ronghua Shang, Weisheng Dong, Junpeng Zhang, Yuetong Ding, Liguo Yang, Guangming Shi  
-  *IEEE Transactions on Geoscience and Remote Sensing (<span style="color: #1565c0; font-weight: bold;">IEEE TGRS</span>)*, 2026. <span style="color: #c62828; font-weight: bold;">(ESI Highly Cited Paper)</span> [[Paper](https://ieeexplore.ieee.org/document/11367030/)] [[Code](https://github.com/jiefeng0109/M3BS)]
+  *IEEE Transactions on Geoscience and Remote Sensing (<span style="color: blue; font-weight: bold;">IEEE TGRS</span>)*, 2026. <span style="color: red; font-weight: bold;">(ESI Highly Cited Paper)</span> [[Paper](https://ieeexplore.ieee.org/document/11367030/)] [[Code](https://github.com/jiefeng0109/M3BS)]
 * **MR-Selection: A Meta-Reinforcement Learning Approach for Zero-Shot Hyperspectral Band Selection**  
   Jie Feng, Gaiqin Bai, **Di Li**, Xiangrong Zhang, Ronghua Shang, Licheng Jiao  
-  *IEEE Transactions on Geoscience and Remote Sensing (<span style="color: #1565c0; font-weight: bold;">IEEE TGRS</span>)*, 61, 1-20, 2022. [[Paper](https://ieeexplore.ieee.org/document/9998526/)]
+  *IEEE Transactions on Geoscience and Remote Sensing (<span style="color: blue; font-weight: bold;">IEEE TGRS</span>)*, 61, 1-20, 2022. [[Paper](https://ieeexplore.ieee.org/document/9998526/)]
 * **Deep Reinforcement Learning for Semisupervised Hyperspectral Band Selection**  
   Jie Feng, **Di Li**, Jinjia Gu, Xianghai Cao, Ronghua Shang, Xiangrong Zhang, Licheng Jiao  
-  *IEEE Transactions on Geoscience and Remote Sensing (<span style="color: #1565c0; font-weight: bold;">IEEE TGRS</span>)*, 60, 1-19, 2021. <span style="color: #c62828; font-weight: bold;">(ESI Highly Cited Paper & Hot Paper)</span> [[Paper](https://ieeexplore.ieee.org/abstract/document/9358199)]
+  *IEEE Transactions on Geoscience and Remote Sensing (<span style="color: blue; font-weight: bold;">IEEE TGRS</span>)*, 60, 1-19, 2021. <span style="color: red; font-weight: bold;">(ESI Highly Cited Paper & Hot Paper)</span> [[Paper](https://ieeexplore.ieee.org/abstract/document/9358199)]
 
 For a complete list of publications, please visit the [Publications](/publications/) page or my [Google Scholar profile](https://scholar.google.com/citations?user=BShkZBsAAAAJ).
