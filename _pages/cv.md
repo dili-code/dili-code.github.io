@@ -11,41 +11,23 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Xidian University, 2023-
-* M.S. in Xidian University, 2018-2021
-* B.S. in Xidian University, 2014-2018
+* **Ph.D.** in Xidian University, 2023 - Present
+* **M.S.** in Xidian University, 2018 - 2021
+* **B.S.** in Xidian University, 2014 - 2018
 
-Work experience
+Work Experience
 ======
-* R&D Engineer, Baidu, 2021-2023
-  
-<!-- Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3 -->
+* **R&D Engineer**, Baidu, 2021 - 2023
 
-<!-- Publications
+Research Interests
+======
+* 3D Scene Understanding & 3D Gaussian Splatting (3DGS)
+* 3D Affordance Reasoning & Embodied AI
+* Vision-Language Models & Cross-View Spatial Intelligence
+* Hyperspectral Image Analysis, Meta-Learning & Reinforcement Learning
+
+Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams -->

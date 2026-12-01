@@ -22,23 +22,23 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Lidi"
+  name             : "Di Li"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. student at Xidian University, specializing in 3D scene understanding"
+  bio              : "Ph.D. student at Xidian University, specializing in 3D scene understanding and remote sensing"
   location         : "Xi'an, China"
   employer         : "Xidian University"
   uri              : # URL
   email            : "dili@stu.xidian.edu.cn" 
 
-  # # Academic websites
-  # arxiv            : # URL - Update with the correct link to your profile
-  # googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
-  # impactstory      : # URL
-  # orcid            : "http://orcid.org/yourorcidurl"
-  # semantic         : # URL
-  # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  # researchgate     : # URL
-  # scopus           : # URL
+  # Academic websites
+  arxiv            : # URL - Update with the correct link to your profile
+  googlescholar    : "https://scholar.google.com/citations?user=BShkZBsAAAAJ"
+  impactstory      : # URL
+  orcid            : # "http://orcid.org/yourorcidurl"
+  semantic         : # URL
+  pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  researchgate     : # URL
+  scopus           : # URL
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
@@ -76,12 +76,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
   manuscripts:
     title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  preprints:
+    title: 'Preprints'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"

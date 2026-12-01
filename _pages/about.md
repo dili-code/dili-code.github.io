@@ -1,51 +1,53 @@
 ---
 permalink: /
-title: "Lidi's personal websites"
+title: "About Me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-This is the front page of a website of Lidi.
+I am currently a Ph.D. student at the Key Laboratory of Intelligent Perception and Image Understanding of Ministry of Education, **Xidian University**, advised by Prof. [Jie Feng](https://scholar.google.com/citations?user=G0DT_oYAAAAJ) and Prof. Guangming Shi. Previously, I worked as an R&D Engineer at **Baidu** from 2021 to 2023, and received my M.S. (2021) and B.S. (2018) degrees from Xidian University.
 
-<!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+## Research Interests
+* **3D Scene Understanding & Embodied AI**: 3D Gaussian Splatting (3DGS), 3D Affordance Reasoning, Open-Vocabulary & Egocentric 3D Scene Understanding
+* **Multimodal Foundation Models**: Vision-Language Models (VLMs), Agentic Spatial Reasoning, Reinforcement Learning (GRPO)
+* **Remote Sensing & Hyperspectral Image Analysis**: Cross-View UAV-Satellite Spatial Intelligence, Meta-Learning & Reinforcement Learning for Hyperspectral Band Selection
 
-A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+## News
+* **[2026]** Two papers (**A3R** and **LinkS²Bench**) have been accepted to **AAAI 2027**!
+* **[2026]** One paper on few-shot heterogeneous hyperspectral band selection (**FHBS-UML**) has been accepted to **IEEE TGRS** (as Corresponding Author).
+* **[2026]** One paper on zero-shot heterogeneous hyperspectral band selection (**M³BS**) has been accepted to **IEEE TGRS** and selected as an **ESI Highly Cited Paper**!
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the markdown files! Finally, you can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+## Selected Publications
+(* indicates corresponding author)
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+### 3D Scene Understanding & Spatial Intelligence
+* **A3R: Agentic Affordance Reasoning via Cross-Dimensional Evidence in 3D Gaussian Scenes**  
+  **Di Li**, Jie Feng, Guanbin Li, Ronghua Shang, Yuhui Zheng, Weisheng Dong, Guangming Shi  
+  *Proceedings of the AAAI Conference on Artificial Intelligence (**AAAI**)*, 2027. [[arXiv](https://arxiv.org/abs/2604.01882)]
+* **Are VLMs Lost Between Sky and Space? LinkS²Bench for UAV-Satellite Dynamic Cross-View Spatial Intelligence**  
+  Dian Liu, Jie Feng, **Di Li**, Yuhui Zheng, Guanbin Li, Weisheng Dong, Guangming Shi  
+  *Proceedings of the AAAI Conference on Artificial Intelligence (**AAAI**)*, 2027. [[arXiv](https://arxiv.org/abs/2604.02020)]
+* **SeqAffordSplat: Scene-level Sequential Affordance Reasoning on 3D Gaussian Splatting**  
+  **Di Li**, Jie Feng, Jiahao Chen, Weisheng Dong, Guanbin Li, Yuhui Zheng, Mingtao Feng, Guangming Shi  
+  *arXiv preprint arXiv:2507.23772*, 2025. [[arXiv](https://arxiv.org/abs/2507.23772)]
+* **EgoSplat: Open-Vocabulary Egocentric Scene Understanding with Language Embedded 3D Gaussian Splatting**  
+  **Di Li**, Jie Feng, Jiahao Chen, Weisheng Dong, Guanbin Li, Guangming Shi, Licheng Jiao  
+  *arXiv preprint arXiv:2503.11345*, 2025. [[arXiv](https://arxiv.org/abs/2503.11345)] [[Code](https://github.com/dili-code/EgoSplat)]
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+### Hyperspectral Image Analysis & Remote Sensing
+* **Few-Shot Heterogeneous Hyperspectral Band Selection via Uncertainty-Aware Meta-Learning**  
+  Jie Feng, Tao Tao, **Di Li\***, Yuhui Zheng, Ronghua Shang, Weisheng Dong, Guangming Shi  
+  *IEEE Transactions on Geoscience and Remote Sensing (**IEEE TGRS**)*, 2026. [[Paper](https://ieeexplore.ieee.org/document/11589409/)]
+* **Multi-Teacher Multi-Objective Meta-Learning for Zero-Shot Heterogeneous Hyperspectral Band Selection**  
+  **Di Li**, Jie Feng, Baofa He, Ronghua Shang, Weisheng Dong, Junpeng Zhang, Yuetong Ding, Liguo Yang, Guangming Shi  
+  *IEEE Transactions on Geoscience and Remote Sensing (**IEEE TGRS**)*, 2026. (**ESI Highly Cited Paper**) [[Paper](https://ieeexplore.ieee.org/document/11367030/)] [[Code](https://github.com/jiefeng0109/M3BS)]
+* **MR-Selection: A Meta-Reinforcement Learning Approach for Zero-Shot Hyperspectral Band Selection**  
+  Jie Feng, Gaiqin Bai, **Di Li**, Xiangrong Zhang, Ronghua Shang, Licheng Jiao  
+  *IEEE Transactions on Geoscience and Remote Sensing (**IEEE TGRS**)*, 61, 1-20, 2022. [[Paper](https://ieeexplore.ieee.org/document/9998526/)]
+* **Deep Reinforcement Learning for Semisupervised Hyperspectral Band Selection**  
+  Jie Feng, **Di Li**, Jinjia Gu, Xianghai Cao, Ronghua Shang, Xiangrong Zhang, Licheng Jiao  
+  *IEEE Transactions on Geoscience and Remote Sensing (**IEEE TGRS**)*, 60, 1-19, 2021. (**ESI Highly Cited Paper & Hot Paper**) [[Paper](https://ieeexplore.ieee.org/abstract/document/9358199)]
 
-Create content & metadata
-------
-For site content, there is one markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
-
-**Markdown generator**
-
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the markdown files, then commit and push them to the GitHub repository.
-
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
-
-Example: editing a markdown file for a talk
-![Editing a markdown file for a talk](/images/editing-talk.png)
-
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful. -->
+For a complete list of publications, please visit the [Publications](/publications/) page or my [Google Scholar profile](https://scholar.google.com/citations?user=BShkZBsAAAAJ).
