@@ -15,6 +15,7 @@ I am currently a Ph.D. student at the Key Laboratory of Intelligent Perception a
 * **Remote Sensing & Hyperspectral Image Analysis**: Cross-View UAV-Satellite Spatial Intelligence, Meta-Learning & Reinforcement Learning for Hyperspectral Band Selection
 
 ## News
+* **[2026]** One paper on open-vocabulary egocentric 3D scene understanding (**EgoSplat**) has been accepted to <span style="color: blue; font-weight: bold;">Pattern Recognition</span>!
 * **[2026]** Two papers (**A3R** and **LinkS²Bench**) have been accepted to <span style="color: blue; font-weight: bold;">AAAI 2027</span>!
 * **[2026]** One paper on few-shot heterogeneous hyperspectral band selection (**FHBS-UML**) has been accepted to <span style="color: blue; font-weight: bold;">IEEE TGRS</span> (as Corresponding Author).
 * **[2026]** One paper on zero-shot heterogeneous hyperspectral band selection (**M³BS**) has been accepted to <span style="color: blue; font-weight: bold;">IEEE TGRS</span> and selected as an <span style="color: red; font-weight: bold;">ESI Highly Cited Paper</span>!
@@ -33,7 +34,7 @@ I am currently a Ph.D. student at the Key Laboratory of Intelligent Perception a
   *arXiv preprint arXiv:2507.23772*, 2025. [[arXiv](https://arxiv.org/abs/2507.23772)]
 * **EgoSplat: Open-Vocabulary Egocentric Scene Understanding with Language Embedded 3D Gaussian Splatting**  
   **Di Li**, Jie Feng, Jiahao Chen, Weisheng Dong, Guanbin Li, Guangming Shi, Licheng Jiao  
-  *arXiv preprint arXiv:2503.11345*, 2025. [[arXiv](https://arxiv.org/abs/2503.11345)] [[Code](https://github.com/dili-code/EgoSplat)]
+  *Pattern Recognition (<span style="color: blue; font-weight: bold;">PR</span>)*, 2026. [[arXiv](https://arxiv.org/abs/2503.11345)] [[Code](https://github.com/dili-code/EgoSplat)]
 
 ### Hyperspectral Image Analysis & Remote Sensing
 * **Few-Shot Heterogeneous Hyperspectral Band Selection via Uncertainty-Aware Meta-Learning**  
